@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nishstory Toys</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Nishstory Toys</h1>
+    <p>Keceriaan Bermain untuk Semua Anak</p>
+  </header>
+
+  <section id="slider">
+    <h2>Produk Terlaris</h2>
+    <div class="slider-container">
+      <div class="slide"><img src="assets/images/toy-car.svg" alt="Mobil Mainan"></div>
+      <div class="slide"><img src="assets/images/robot.svg" alt="Robot Mainan"></div>
+      <div class="slide"><img src="assets/images/doll.svg" alt="Boneka"></div>
+      <div class="slide"><img src="assets/images/blocks.svg" alt="Balok"></div>
+      <div class="slide"><img src="assets/images/ball.svg" alt="Bola"></div>
+    </div>
+  </section>
+
+  <section id="cart">
+    <h2>Keranjang Belanja</h2>
+    <ul id="cart-items"></ul>
+    <button id="checkout">Checkout</button>
+  </section>
+
+  <section id="feedback">
+    <h2>Kritik & Saran</h2>
+    <form id="feedbackForm">
+      <textarea placeholder="Tulis kritik & saran..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <section id="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <ul id="testimoni-list">
+      <li>"Mainannya bagus banget, anak saya senang!" - Rina</li>
+    </ul>
+    <form id="testimoniForm">
+      <input type="text" id="nama" placeholder="Nama" required>
+      <textarea id="pesan" placeholder="Tulis testimoni..." required></textarea>
+      <button type="submit">Kirim Testimoni</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Alamat Toko: Jl. Dipenogoro 74, Bogor</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

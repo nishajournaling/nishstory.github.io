@@ -1,0 +1,44 @@
+body{
+  font-family: Arial, sans-serif;
+  background: #fff9f0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+header{
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fbc2eb, #a1c4fd);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+h1{ margin: 0; }
+section{ padding: 20px; }
+#slider .slider-container{
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+}
+.slide img{ width: 150px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+#cart, #feedback, #testimoni{
+  background: #fff;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+button{
+  background: #ff6f61;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover{ background: #e85b50; }
+footer{
+  text-align: center;
+  background: #eee;
+  padding: 15px;
+  margin-top: 20px;
+}
